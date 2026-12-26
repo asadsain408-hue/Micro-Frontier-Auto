@@ -1,11 +1,18 @@
+
 [
   {
     "id": 1,
-    "title": "",
-    "description": "",
-    "tags": [],
-    "voiceover_script": "",
-    "visual_keywords": [],
+    "title": "5 Mysterious Places on Earth",
+    "description": "Discover five mysterious places that scientists still struggle to explain.",
+    "tags": ["mystery", "facts", "history", "shorts"],
+    "voiceover_script": "Our planet is full of mysteries. Number five, the Bermuda Triangle. Number four, the ancient city of Petra. Number three, the mysterious Nazca Lines. Number two, the underground city of Derinkuyu. And number one, the ancient stones of Stonehenge. Which mystery fascinates you the most?",
+    "visual_keywords": [
+      "Bermuda Triangle aerial",
+      "Petra ancient city",
+      "Nazca Lines aerial",
+      "Derinkuyu underground city",
+      "Stonehenge aerial"
+    ],
     "used": false
   }
 ]
